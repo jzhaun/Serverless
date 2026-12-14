@@ -1,0 +1,11 @@
+GET /
+GET /about
+GET /contact
+GET /menu
+GET /menu/{itemId}
+POST /orders
+GET /orders
+GET /orders/{orderId}
+PUT /orders/{orderId}/status
+GET /settings
+GET /system-info
